@@ -1,0 +1,64 @@
+# Build outputs
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+
+# Build directories
+Debug/
+Release/
+Build/
+
+# IDE specific files - STM32CubeIDE/Eclipse
+.metadata/
+.settings/
+.cproject
+.project
+*.launch
+
+# IDE specific files - Keil
+*.uvopt
+*.uvoptx
+*.uvgui.*
+Listings/
+Objects/
+*.bak
+*.ddk
+
+# IAR
+Debug/
+Release/
+settings/
+*.dep
+*.ewt
+*.dnx
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Generated documentation
+html/
+latex/
+
+# Python (if using scripts)
+__pycache__/
+*.pyc
+*.pyo
